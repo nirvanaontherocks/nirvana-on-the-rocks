@@ -3,115 +3,139 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nirvana On The Rocks | Hospitality Beverage Consulting &amp; Private Events</title>
-  <meta name="description" content="Nirvana On The Rocks — Luxury hospitality beverage consulting and curated private event bar experiences by Manjeet Singh Rathore." />
+  <title>Nirvana On The Rocks</title>
   <style>
-    :root {
-      --bg: #0b0b0c;
-      --surface: #141416;
-      --surface-alt: #1b1b1f;
-      --border: rgba(212, 175, 55, 0.24);
-      --gold: #d4af37;
-      --gold-soft: #e7cb6d;
-      --text: #f5f3ee;
-      --muted: #b3aea3;
-      --radius: 14px;
-    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:#0b0b0c;color:#f5f3ee;font-family:system-ui,-apple-system,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:980px;margin:0 auto;padding:0 18px}
+    header{position:sticky;top:0;background:rgba(11,11,12,.94);border-bottom:1px solid rgba(212,175,55,.25);z-index:10}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:10px;flex-wrap:wrap}
+    .logo-txt{font-family:Georgia,serif;color:#d4af37;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:1.05rem}
+    .links{display:flex;gap:14px;font-size:.88rem;color:#b3aea3}
+    .hero{padding:60px 0 48px;text-align:center}
+    .tag{display:inline-block;border:1px solid rgba(212,175,55,.3);color:#e7cb6d;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;padding:5px 12px;border-radius:99px;margin-bottom:16px}
+    h1{font-family:Georgia,serif;font-size:clamp(1.85rem,5vw,3rem);line-height:1.2;margin-bottom:14px}
+    h1 span{color:#d4af37}
+    .sub{color:#b3aea3;max-width:620px;margin:0 auto 26px}
+    .btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .btn{padding:12px 22px;border-radius:10px;font-weight:600;font-size:.92rem;border:1px solid rgba(212,175,55,.35);cursor:pointer}
+    .btn-gold{background:#d4af37;color:#0b0b0c;border-color:#d4af37}
+    section{padding:46px 0;border-top:1px solid rgba(255,255,255,.08)}
+    .kicker{color:#d4af37;font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:6px}
+    h2{font-family:Georgia,serif;font-size:1.7rem;margin-bottom:10px}
+    .desc{color:#b3aea3;margin-bottom:22px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:#141416;border:1px solid rgba(212,175,55,.24);border-radius:12px;padding:20px}
+    .card h3{font-family:Georgia,serif;color:#e7cb6d;margin-bottom:10px;font-size:1.12rem}
+    .card ul{list-style:none;display:grid;gap:8px;color:#b3aea3;font-size:.92rem}
+    input,select,textarea{width:100%;background:#1b1b1f;border:1px solid rgba(255,255,255,.15);color:#f5f3ee;padding:10px 12px;border-radius:8px;margin-top:4px;margin-bottom:12px;font-size:.94rem}
+    footer{border-top:1px solid rgba(212,175,55,.24);padding:24px 0;text-align:center;color:#b3aea3;font-size:.84rem}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="logo-txt">Nirvana On The Rocks</a>
+      <div class="links">
+        <a href="#consulting">Consulting</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Inquire</a>
+      </div>
+    </div>
+  </header>
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+  <main>
+    <section class="hero" style="border-top:none">
+      <div class="wrap">
+        <span class="tag">By Manjeet Singh Rathore</span>
+        <h1>Elevated Bar Programs &amp; <span>Bespoke Beverage Experiences</span></h1>
+        <p class="sub">Hospitality beverage consulting, menu engineering, operational SOPs, and curated private event bars.</p>
+        <div class="btns">
+          <a href="#consulting" class="btn btn-gold">Explore Consulting</a>
+          <a href="#events" class="btn">Book Private Event</a>
+        </div>
+      </div>
+    </section>
 
-    html {
-      scroll-behavior: smooth;
-      overflow-x: hidden;
-    }
+    <section id="consulting">
+      <div class="wrap">
+        <div class="kicker">THE SPIRIT OF CREATION</div>
+        <h2>Hospitality Beverage Consulting</h2>
+        <p class="desc">End-to-end bar setup, menu architecture, costing strategy, and team training for lounges, restaurants, and resorts.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Concept &amp; Menu Engineering</h3>
+            <ul>
+              <li>• Custom bar concept creation &amp; brand alignment</li>
+              <li>• Signature cocktail &amp; zero-proof mocktail curation</li>
+              <li>• Standardized recipe specs &amp; beverage costing</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Operations &amp; Staff Readiness</h3>
+            <ul>
+              <li>• Bar station workflow &amp; equipment planning</li>
+              <li>• Opening, closing, inventory &amp; requisition SOPs</li>
+              <li>• Bartender training &amp; launch support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
+    <section id="events">
+      <div class="wrap">
+        <div class="kicker">CRAFTING BEVERAGE EXPERIENCES</div>
+        <h2>Curated Private Event Bars</h2>
+        <p class="desc">Bespoke beverage menus and seamless on-ground bar execution for private celebrations and exclusive gatherings.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Tailored Event Menus</h3>
+            <ul>
+              <li>• Custom cocktails &amp; zero-proof selections</li>
+              <li>• Fresh infusions, balanced citrus &amp; refined garnishes</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Seamless Execution</h3>
+            <ul>
+              <li>• Complete prep planning &amp; glassware checklists</li>
+              <li>• Polished service from setup to final pour</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    <section id="contact">
+      <div class="wrap">
+        <div class="kicker">START A CONVERSATION</div>
+        <h2>Inquiries &amp; Bookings</h2>
+        <p class="desc">Email directly at <a href="mailto:nirvanaontherocks@gmail.com" style="color:#d4af37">nirvanaontherocks@gmail.com</a> or send a quick inquiry below.</p>
+        <div class="card" style="max-width:520px">
+          <form onsubmit="event.preventDefault();window.location.href='mailto:nirvanaontherocks@gmail.com?subject='+encodeURIComponent(this.t.value+' - '+this.n.value)+'&body='+encodeURIComponent('Name: '+this.n.value+'\nType: '+this.t.value+'\nLocation/Date: '+this.l.value+'\nDetails: '+this.m.value)">
+            <label>Your Name<input name="n" required placeholder="Enter your name" /></label>
+            <label>Engagement Type
+              <select name="t">
+                <option>Hospitality Beverage Consulting</option>
+                <option>Private Event Bar</option>
+              </select>
+            </label>
+            <label>City / Venue / Date<input name="l" placeholder="e.g., Siliguri / Resort / Dec 2026" /></label>
+            <label>Requirement<textarea name="m" rows="3" placeholder="Tell us about your project or event..."></textarea></label>
+            <button type="submit" class="btn btn-gold" style="width:100%">Send Inquiry via Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    .container {
-      width: 100%;
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Navbar */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(11, 11, 12, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      min-height: 70px;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding: 10px 0;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-    }
-
-    .nav-logo {
-      height: 40px;
-      width: auto;
-      max-width: 120px;
-      object-fit: contain;
-      display: block;
-    }
-
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .brand-title {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.05rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--gold);
-      line-height: 1.2;
-    }
-
-    .brand-sub {
-      font-size: 0.68rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 16px;
-      font-size: 0.88rem;
-      color: var(--muted);
-      flex-wrap: wrap;
-    }
-
-    .nav-links a:hover {
-      color: var(--gold
+  <footer>
+    <div class="wrap">
+      <strong style="color:#d4af37">Nirvana On The Rocks</strong> — The Spirit of Creation &bull; Crafting Beverage Experiences<br />
+      <a href="mailto:nirvanaontherocks@gmail.com">nirvanaontherocks@gmail.com</a>
+    </div>
+  </footer>
+</body>
+        </html>
